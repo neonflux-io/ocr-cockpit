@@ -11,8 +11,6 @@
 next-env.d.ts
 
 # env / secrets
-.env
-.env.*
 !.env.example
 *.pem
 
@@ -26,7 +24,6 @@ next-env.d.ts
 
 # os / editor
 .DS_Store
-.vscode/*
 !.vscode/extensions.json
 *.log
 npm-debug.log*
@@ -36,3 +33,4 @@ npm-debug.log*
 
 # sales material (pitch, pricing, proposal copy) — local only, never publish
 /sales/
+config.bat
